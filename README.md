@@ -6,6 +6,7 @@
   - Lê Minh Khiêm - 2A202601645 — Fullstack AI & Data Engineer
 - **Tên dự án:** VIFA — AI Agent tư vấn xe máy điện VinFast (Mô hình B2B2C cho Showroom Ủy Quyền)
 - **Mục tiêu 30–90 ngày:** Triển khai Pilot trên 3 showroom ủy quyền VinFast, đạt Partner Activation Rate ≥ 75%, xử lý ≥ 100 lead thật, giữ Containment Rate ≥ 80% và chi phí phục vụ ≤ 45.000đ/Lead.
+- **Link sản phẩm/demo (nếu có):** _(chưa có demo public, đang trong giai đoạn Pilot nội bộ)_
 - **File bài làm chính:** [`Day27_AI-Team-Lab_TeamBan1.pdf`](./Day27_AI-Team-Lab_TeamBan1.pdf) (Tài liệu PDF 4 trang chuẩn hoá toàn bộ 4 Artefact).
 
 ---
