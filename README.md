@@ -1,6 +1,6 @@
 # Track 1 - Day 27 — AI Team Lab: từ Stakeholder đến Team Health & Growth Plan
 
-- **Team:** Ban1
+- **Team:** Bàn 1
 - **Thành viên:** 
   - La Thị Thanh Tuyết - 2A202601589 — AI Product & Domain Lead (Tổng hợp)
   - Lê Minh Khiêm - 2A202601645 — Fullstack AI & Data Engineer
